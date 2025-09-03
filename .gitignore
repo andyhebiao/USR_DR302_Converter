@@ -1,0 +1,27 @@
+# wineview bak files
+*.emtp.bak*
+*.exob
+
+# zip
+*.zip
+*.rar
+*.7z
+
+
+# office temp file
+~$*.doc
+~$*.docx
+~$*.xlsx
+~$*.xls
+~$*.~vsdx
+
+# log file
+*.log
+
+# matlab
+*.asv
+
+
+# CAD file
+*.dwl*
+*.bak
